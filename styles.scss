@@ -1,0 +1,226 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.container {
+  max-width: 1414px;
+  margin: 0 auto;
+  padding: 0px 20px;
+}
+.ota-sn {
+  background-image: url(./glavniy.jpg);
+  background-repeat: no-repeat;
+  background-color: transparent;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  z-index: 2;
+}
+
+.sos {
+  background: #120b0b82;
+  padding: 29px 0px;
+}
+.off {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar {
+  z-index: 1;
+  transform: translateY(-300px);
+  padding: 30px 0;
+  width: 100%;
+  position: absolute;
+  background: rgb(46, 230, 247);
+  top: 65px;
+  left: 0;
+  transition: transform 1s linear;
+}
+.open {
+  transform: translateY(27px);
+}
+.hoh {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+ul {
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+  list-style-type: none;
+  text-decoration: none;
+}
+a {
+  list-style-type: none;
+  text-decoration: none;
+  color: white;
+}
+.btn1 {
+  border: none;
+  width: 21px;
+  height: 21px;
+  background: none;
+}
+.img1 {
+  width: 150px;
+}
+.close-btn {
+  background-image: url("./closebtn.svg");
+}
+.solin {
+  color: white;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.xcx {
+  color: white;
+  text-align: center;
+  font-size: 20px;
+}
+.qas {
+  padding-top: 80px;
+}
+.aslo {
+  text-align: center;
+}
+.ava1 {
+  background-color: black;
+  color: white;
+  width: 150px;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+}
+.ava1:hover {
+  background-color: blue;
+}
+.oso1 {
+  width: 350px;
+  height: 350px;
+  border-radius: 20px;
+}
+.btnimg {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ota3 {
+  margin-top: 30px;
+}
+.waleu {
+  margin-top: 30px;
+}
+.dodo {
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+}
+.fof {
+  margin-top: 30px;
+}
+.walue {
+  text-align: center;
+  margin-top: 30px;
+}
+.oppo {
+  text-align: center;
+  margin-top: 20px;
+}
+.olop {
+  width: 350px;
+  height: 350px;
+  border-radius: 20px;
+}
+.dof {
+  display: block;
+  margin: 0 auto;
+  width: 250px;
+  padding: 10px;
+  border-radius: 20px;
+  margin-bottom: 50px;
+  border: none;
+}
+.acas {
+  margin-top: 30px;
+  background-image: url(./oxirgi.png);
+  background-repeat: no-repeat;
+  background-color: transparent;
+  background-size: cover;
+  border-radius: 15px;
+  background-position: center;
+  position: relative;
+}
+
+.oppo1 {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+}
+.img10 {
+  width: 200px;
+}
+.toreto {
+  margin-top: 30px;
+}
+.rors {
+  text-align: center;
+}
+.zasa {
+  margin-left: 50px;
+}
+
+@media only screen and (min-width: 768px) {
+  .medis {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hoht {
+    display: none;
+  }
+  .dodo {
+    width: 700px;
+    border-radius: 20px;
+  }
+  .olop {
+    width: 450px;
+    height: 450px;
+  }
+}
+
+@media only screen and (min-width: 1414px) {
+  .medis1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+  }
+  .dodo {
+    width: 1400px;
+    border-radius: 20px;
+  }
+  .olop {
+    width: 500px;
+    height: 500px;
+  }
+  .navbar {
+    position: static;
+    transform: translate(0px);
+    background: none;
+  }
+  .azaa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+  }
+}

@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0px;
+}
+.container {
+  width: 1140px;
+  margin: 0px auto;
+  padding: 0 20px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 10px;
+}
+.a {
+  background-color: blue;
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+}
+
+.b {
+  border: 1px solid green;
+  padding: 5px 5px;
+  border-radius: 50px;
+  color: green;
+}
+.d {
+  background-color: red;
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+}
+.e {
+  background-color: gray;
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+}
+.f {
+  background-color: purple;
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+}
+.g {
+  background-color: orange;
+  padding: 5px;
+  border-radius: 8px;
+  color: white;
+}
+
+.a:hover {
+  transform: translateX(300px);
+  transition: transform 1s linear;
+}
+.b:hover {
+  transform: translateY(300px);
+  transition: transform 1s linear;
+}
+.d:hover {
+  transform: scaleX(2);
+  transition: transform 1s linear;
+}
+.e:hover {
+  transform: scaleY(2);
+  transition: transform 1s linear;
+}
+.f:hover {
+  transform: rotateX(360deg);
+  transition: transform 1s linear;
+}
+.g:hover {
+  transform: rotateY(360deg);
+  transition: transform 1s linear;
+}
